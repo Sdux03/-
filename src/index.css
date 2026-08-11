@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  /* 晨曦橙红主色 */
+  --color-brand-50: #fff5f3;
+  --color-brand-100: #ffe8e3;
+  --color-brand-200: #ffd0c6;
+  --color-brand-300: #ffa896;
+  --color-brand-400: #ff7d63;
+  --color-brand-500: #ff6a3d;
+  --color-brand-600: #ff4757;
+  --color-brand-700: #e63946;
+  --color-brand-800: #c1121f;
+  --color-brand-900: #9d0208;
+
+  /* 深蓝辅助色 */
+  --color-ink-50: #f0f4f8;
+  --color-ink-100: #d9e2ec;
+  --color-ink-500: #486581;
+  --color-ink-700: #243b53;
+  --color-ink-900: #102a43;
+
+  /* 中性色 */
+  --color-canvas: #ffffff;
+  --color-canvas-alt: #f8f9fb;
+  --color-line: #e5e7eb;
+  --color-line-soft: #f3f4f6;
+
+  --font-display: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-body: "Noto Sans SC", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-numeric: "HK Grotesk", "DIN", "Inter", sans-serif;
+}
+
+:root {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+/* 平滑滚动 */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f8f9fb;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff6a3d;
+}
